@@ -1,9 +1,9 @@
 # libqmail
 
-This page documents 163 API manuals for libqmail. These manuals have been converted from the original UNIX man pages using [pandoc](https://pandoc.org/). This page and the conversion to markdown have been done using a script named `man2md`.
+This page documents 164 API manuals for libqmail. These manuals have been converted from the original UNIX man pages using [pandoc](https://pandoc.org/). This page and the conversion to markdown have been done using a script named `man2md`.
 
 ### libqmail
-163 manuals  
+164 manuals  
 
 [add\_of (3)](https://github.com/mbhangui/libqmail/wiki/add_of.3) - add two integers, check for arithmetic overflow  
 [alloc (3)](https://github.com/mbhangui/libqmail/wiki/alloc.3) - allocate memory  
@@ -67,6 +67,7 @@ This page documents 163 API manuals for libqmail. These manuals have been conver
 [imult16 (3)](https://github.com/mbhangui/libqmail/wiki/imult16.3) - integer multiplication with overflow checking  
 [imult32 (3)](https://github.com/mbhangui/libqmail/wiki/imult32.3) - integer multiplication with overflow checking  
 [imult64 (3)](https://github.com/mbhangui/libqmail/wiki/imult64.3) - integer multiplication with overflow checking  
+[iopause (3)](https://github.com/mbhangui/libqmail/wiki/iopause.3) - stateful handling of events based on the poll interface or file descriptors  
 [leapsecs (3)](https://github.com/mbhangui/libqmail/wiki/leapsecs.3) - handle UTC leap seconds  
 [mess822 (3)](https://github.com/mbhangui/libqmail/wiki/mess822.3) - parse a mail message header in RFC 822 format  
 [mess822\_addr (3)](https://github.com/mbhangui/libqmail/wiki/mess822_addr.3) - extract addresses from an RFC 822 field  
@@ -168,3 +169,4 @@ This page documents 163 API manuals for libqmail. These manuals have been conver
 [umult32 (3)](https://github.com/mbhangui/libqmail/wiki/umult32.3) - integer multiplication with overflow checking  
 [umult64 (3)](https://github.com/mbhangui/libqmail/wiki/umult64.3) - integer multiplication with overflow checking  
 [wait (3)](https://github.com/mbhangui/libqmail/wiki/wait.3) - check child process status  
+  
