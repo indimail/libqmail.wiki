@@ -1,9 +1,9 @@
 # libqmail
 
-This page documents 164 API manuals for libqmail. These manuals have been converted from the original UNIX man pages using [pandoc](https://pandoc.org/). This page and the conversion to markdown have been done using a script named `man2md`.
+This page documents 167 API manuals for libqmail. These manuals have been converted from the original UNIX man pages using [pandoc](https://pandoc.org/). This page and the conversion to markdown have been done using a script named `man2md`.
 
 ### libqmail
-164 manuals  
+167 manuals  
 
 [add\_of (3)](https://github.com/mbhangui/libqmail/wiki/add_of.3) - add two integers, check for arithmetic overflow  
 [alloc (3)](https://github.com/mbhangui/libqmail/wiki/alloc.3) - allocate memory  
@@ -96,8 +96,10 @@ This page documents 164 API manuals for libqmail. These manuals have been conver
 [qgetservbyport\_r (3)](https://github.com/mbhangui/libqmail/wiki/qgetservbyport_r.3) - get service entry (reentrant)  
 [qgetservent (3)](https://github.com/mbhangui/libqmail/wiki/qgetservent.3) - get service entry  
 [qgetservent\_r (3)](https://github.com/mbhangui/libqmail/wiki/qgetservent_r.3) - get service entry (reentrant)  
+[qprintf (3)](https://github.com/mbhangui/libqmail/wiki/qprintf.3) - formatted output conversion  
 [qsetgrent (3)](https://github.com/mbhangui/libqmail/wiki/qsetgrent.3) - get group file entry  
 [qsetpwent (3)](https://github.com/mbhangui/libqmail/wiki/qsetpwent.3) - get password file entry  
+[qsnprintf (3)](https://github.com/mbhangui/libqmail/wiki/qsnprintf.3) - formatted output conversion  
 [qtime (3)](https://github.com/mbhangui/libqmail/wiki/qtime.3) - transform date and time to ASCII  
 [range\_ptrinbuf (3)](https://github.com/mbhangui/libqmail/wiki/range_ptrinbuf.3) - range check pointer in buffer  
 [range\_str2inbuf (3)](https://github.com/mbhangui/libqmail/wiki/range_str2inbuf.3) - range check for string in buffer  
@@ -130,6 +132,7 @@ This page documents 164 API manuals for libqmail. These manuals have been conver
 [stralloc (3)](https://github.com/mbhangui/libqmail/wiki/stralloc.3) - dynamically allocated strings  
 [sub\_of (3)](https://github.com/mbhangui/libqmail/wiki/sub_of.3) - subtract two integers, check for arithmetic overflow  
 [subgetopt (3)](https://github.com/mbhangui/libqmail/wiki/subgetopt.3) - get option character from command line  
+[subprintf (3)](https://github.com/mbhangui/libqmail/wiki/subprintf.3) - formatted output conversion  
 [substdio (3)](https://github.com/mbhangui/libqmail/wiki/substdio.3) - the Sub-Standard Input/Output Library  
 [substdio\_copy (3)](https://github.com/mbhangui/libqmail/wiki/substdio_copy.3) - copy an entire input to output  
 [substdio\_in (3)](https://github.com/mbhangui/libqmail/wiki/substdio_in.3) - substdio input routines  
