@@ -4,7 +4,7 @@ taia - manipulate times with 1-attosecond precision
 
 # SYNTAX
 
-**#include \<taia.h>**
+**\#include \<taia.h\>**
 
 double **taia_approx**(&*t*);  
 double **taia_frac**(&*t*);  
@@ -31,7 +31,7 @@ operations; applications should not look inside **struct taia.**
 
 A **struct taia** variable is commonly used to store a TAI64NA label.
 Each TAI64NA label refers to one attosecond of real time; see
-**http://pobox.com/\~djb/proto/tai64.txt** for more information. The
+**http://pobox.com/~djb/proto/tai64.txt** for more information. The
 integer in the **struct taia** is 10^18 times the second count, plus
 10^9 times the nanosecond count, plus the attosecond count.
 
@@ -70,6 +70,6 @@ The macro **TAIA_FMTFRAC** is defined as 19; this is enough space for
 the output of **taia_fmtfrac** and a terminating NUL.
 
 # SEE ALSO
-[taia_now(3)](https://github.com/mbhangui/libqmail/wiki/taia_now.3),
-[taia_pack(3)](https://github.com/mbhangui/libqmail/wiki/taia_pack.3),
-[tai(3)](https://github.com/mbhangui/libqmail/wiki/tai.3),
+[taia_now(3)](https://github.com/indimail/libqmail/wiki/taia_now.3),
+[taia_pack(3)](https://github.com/indimail/libqmail/wiki/taia_pack.3),
+[tai(3)](https://github.com/indimail/libqmail/wiki/tai.3),

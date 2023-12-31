@@ -4,7 +4,7 @@ fd_copy - duplicate a descriptor
 
 # SYNTAX
 
-**#include \<fd.h>**
+**\#include \<fd.h\>**
 
 int **fd_copy**(*to*,*from*);
 
@@ -23,4 +23,4 @@ guarantee that *to* will remain open, if it was open, in case of error.
 
 # SEE ALSO
 dup(2)
-[fd_move(3)](https://github.com/mbhangui/libqmail/wiki/fd_move.3),
+[fd_move(3)](https://github.com/indimail/libqmail/wiki/fd_move.3),

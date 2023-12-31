@@ -4,7 +4,7 @@ uint16_unpack_big - read an unsigned big-endian 16-bit integer
 
 # SYNTAX
 
-**#include \<uint16.h>**
+**\#include \<uint16.h\>**
 
 uint16 *u*;
 
@@ -20,5 +20,5 @@ architecture (i.e. in network byte order) from *s* and writes it into
 *u* in the native byte order.
 
 # SEE ALSO
-[uint16_pack_big(3)](https://github.com/mbhangui/libqmail/wiki/uint16_pack_big.3),
-[uint16_unpack(3)](https://github.com/mbhangui/libqmail/wiki/uint16_unpack.3),
+[uint16_pack_big(3)](https://github.com/indimail/libqmail/wiki/uint16_pack_big.3),
+[uint16_unpack(3)](https://github.com/indimail/libqmail/wiki/uint16_unpack.3),

@@ -4,7 +4,7 @@ datetime - convert between TAI labels and seconds
 
 # SYNTAX
 
-**#include \<datetime.h>**
+**\#include \<datetime.h\>**
 
 void **datetime_tai**(&*dt*,*t*);
 
@@ -42,4 +42,4 @@ of real-time seconds.
 *dt**.sec***) and returns a datetime_sec.
 
 # SEE ALSO
-[now(3)](https://github.com/mbhangui/libqmail/wiki/now.3)
+[now(3)](https://github.com/indimail/libqmail/wiki/now.3)

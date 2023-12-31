@@ -4,7 +4,7 @@ substdio_in - substdio input routines
 
 # SYNTAX
 
-**#include \<substdio.h>**
+**\#include \<substdio.h\>**
 
 int **substdio_get**(&*s*,*to*,*len*);
 
@@ -83,4 +83,4 @@ space from *s.x* to *s.x*+*s.n*; data is buffered from *s.x + s.n* to
 *s.x*+*s.n*+*s.p*; the total buffer length is *s.n*+*s.p*.
 
 # SEE ALSO
-[substdio(3)](https://github.com/mbhangui/libqmail/wiki/substdio.3)
+[substdio(3)](https://github.com/indimail/libqmail/wiki/substdio.3)

@@ -27,7 +27,7 @@ The **qgetgrgid**() function returns a pointer to a structure containing
 the broken-out fields of the record in the group database that matches
 the group ID *gid*.
 
-The *group* structure is defined in *\<grp.h>* as follows:
+The *group* structure is defined in *\<grp.h\>* as follows:
 
     struct group {
         char   *gr_name;        /* group name */
@@ -50,7 +50,7 @@ stored in *\*result*.
 
 The call
 
-sysconf(\_SC_GETGR_R\_SIZE_MAX)
+sysconf(\_SC_GETGR_R_SIZE_MAX)
 
 returns either -1, without changing *errno*, or an initial suggested
 size for *buf*. (If this size is too small, the call fails with
@@ -96,8 +96,8 @@ Temporary error happened.
 local group database file
 
 # SEE ALSO
-[qgetgrent(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrent.3),
-[qsetgrent(3)](https://github.com/mbhangui/libqmail/wiki/qsetgrent.3),
-[qendgrent(3)](https://github.com/mbhangui/libqmail/wiki/qendgrent.3),
-[grpscan(3)](https://github.com/mbhangui/libqmail/wiki/grpscan.3),
+[qgetgrent(3)](https://github.com/indimail/libqmail/wiki/qgetgrent.3),
+[qsetgrent(3)](https://github.com/indimail/libqmail/wiki/qsetgrent.3),
+[qendgrent(3)](https://github.com/indimail/libqmail/wiki/qendgrent.3),
+[grpscan(3)](https://github.com/indimail/libqmail/wiki/grpscan.3),
 group(5)

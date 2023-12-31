@@ -14,7 +14,7 @@ The function **qgetgrent_r**() is the reentrant versions of
 **qgetgrent**(3). It reads the next group entry from the stream
 initialized by **qsetgrent**(3).
 
-The *group* structure is defined in *\<grp.h>* as follows:
+The *group* structure is defined in *\<grp.h\>* as follows:
 
     struct group {
         char   *gr_name;        /* group name */
@@ -59,10 +59,10 @@ The function **qgetgrent_r**() is not really reentrant since it shares
 the reading position in the stream with all other threads.
 
 # SEE ALSO
-[qgetgrent(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrent.3),
-[qgetgrnam(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrnam.3),
-[qgetgrgid(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrgid.3),
-[qgetgrnam_r(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrnam_r.3),
-[qgetgrgid_r(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrgid_r.3),
-[grpscan(3)](https://github.com/mbhangui/libqmail/wiki/grpscan.3),
+[qgetgrent(3)](https://github.com/indimail/libqmail/wiki/qgetgrent.3),
+[qgetgrnam(3)](https://github.com/indimail/libqmail/wiki/qgetgrnam.3),
+[qgetgrgid(3)](https://github.com/indimail/libqmail/wiki/qgetgrgid.3),
+[qgetgrnam_r(3)](https://github.com/indimail/libqmail/wiki/qgetgrnam_r.3),
+[qgetgrgid_r(3)](https://github.com/indimail/libqmail/wiki/qgetgrgid_r.3),
+[grpscan(3)](https://github.com/indimail/libqmail/wiki/grpscan.3),
 group(5)

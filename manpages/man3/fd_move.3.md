@@ -4,7 +4,7 @@ fd_move - renumber a descriptor
 
 # SYNTAX
 
-**#include \<fd.h>**
+**\#include \<fd.h\>**
 
 int **fd_move**(*to*,*from*);
 
@@ -22,4 +22,4 @@ number, **fd_move** does nothing.
 
 # SEE ALSO
 dup(2)
-[fd_copy(3)](https://github.com/mbhangui/libqmail/wiki/fd_copy.3),
+[fd_copy(3)](https://github.com/indimail/libqmail/wiki/fd_copy.3),

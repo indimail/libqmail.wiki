@@ -4,7 +4,7 @@ array_fail - switch array to have failed
 
 # SYNTAX
 
-**#include \<array.h>**
+**\#include \<array.h\>**
 
 void **array_fail**(array\* *x*);
 
@@ -20,5 +20,5 @@ If *x* is unallocated, array_fail simply switches *x* to have failed.
 If *x* has already failed, array_fail has no effect.
 
 # SEE ALSO
-[array_allocate(3)](https://github.com/mbhangui/libqmail/wiki/array_allocate.3),
-[array_reset(3)](https://github.com/mbhangui/libqmail/wiki/array_reset.3),
+[array_allocate(3)](https://github.com/indimail/libqmail/wiki/array_allocate.3),
+[array_reset(3)](https://github.com/indimail/libqmail/wiki/array_reset.3),

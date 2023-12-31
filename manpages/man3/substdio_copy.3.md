@@ -4,7 +4,7 @@ substdio_copy - copy an entire input to output
 
 # SYNTAX
 
-**#include \<substdio.h>**
+**\#include \<substdio.h\>**
 
 int **substdio_copy**(&*sout*, &*sin*);
 
@@ -23,4 +23,4 @@ Upon a *sout* error, **substdio_copy** returns -3, leaving **errno** set
 appropriately.
 
 # SEE ALSO
-[substdio(3)](https://github.com/mbhangui/libqmail/wiki/substdio.3)
+[substdio(3)](https://github.com/indimail/libqmail/wiki/substdio.3)

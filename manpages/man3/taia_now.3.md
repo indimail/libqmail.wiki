@@ -4,7 +4,7 @@ taia_now - get current time, with 1-attosecond precision
 
 # SYNTAX
 
-**#include \<taia.h>**
+**\#include \<taia.h\>**
 
 void **taia_now**(&*t*);
 
@@ -26,5 +26,5 @@ since 1970-01-01 00:00:10 TAI.
 
 # SEE ALSO
 gettimeofday(2)
-[tai_now(3)](https://github.com/mbhangui/libqmail/wiki/tai_now.3),
-[taia(3)](https://github.com/mbhangui/libqmail/wiki/taia.3),
+[tai_now(3)](https://github.com/indimail/libqmail/wiki/tai_now.3),
+[taia(3)](https://github.com/indimail/libqmail/wiki/taia.3),

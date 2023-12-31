@@ -4,7 +4,7 @@ tai_add - add two struct tai
 
 # SYNTAX
 
-**#include \<tai.h>**
+**\#include \<tai.h\>**
 
 extern int **tai_add**(struct tai\* *t*,const struct tai\* *a*, const
 struct tai\* *b*);
@@ -16,4 +16,4 @@ output may overlap.
 
 # SEE ALSO
 taia_add(3)
-[tai_sub(3)](https://github.com/mbhangui/libqmail/wiki/tai_sub.3),
+[tai_sub(3)](https://github.com/indimail/libqmail/wiki/tai_sub.3),

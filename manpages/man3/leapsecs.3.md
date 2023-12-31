@@ -4,7 +4,7 @@ leapsecs - handle UTC leap seconds
 
 # SYNTAX
 
-**#include \<leapsecs.h>**
+**\#include \<leapsecs.h\>**
 
 int **leapsecs_sub**(&*t*);  
 void **leapsecs_add**(&*t*,*hit*);
@@ -54,4 +54,4 @@ leaves the old table alone on error. For reliability, all long-running
 programs should call **leapsecs_read** at least once every month.
 
 # SEE ALSO
-[tai(3)](https://github.com/mbhangui/libqmail/wiki/tai.3)
+[tai(3)](https://github.com/indimail/libqmail/wiki/tai.3)

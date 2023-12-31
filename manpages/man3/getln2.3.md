@@ -4,7 +4,7 @@ getln2 - read one line of data
 
 # SYNTAX
 
-**#include \<getln.h>**
+**\#include \<getln.h\>**
 
 int **getln2**(&*ss*,&*sa*,&*cont*,&*clen*,*sep*);
 
@@ -31,6 +31,6 @@ If **getln2** sees end-of-input before it sees *sep*, it sets *clen* to
 an error from *ss*, it returns -1, setting **errno** appropriately.
 
 # SEE ALSO
-[stralloc(3)](https://github.com/mbhangui/libqmail/wiki/stralloc.3),
-[substdio(3)](https://github.com/mbhangui/libqmail/wiki/substdio.3),
-[getln(3)](https://github.com/mbhangui/libqmail/wiki/getln.3),
+[stralloc(3)](https://github.com/indimail/libqmail/wiki/stralloc.3),
+[substdio(3)](https://github.com/indimail/libqmail/wiki/substdio.3),
+[getln(3)](https://github.com/indimail/libqmail/wiki/getln.3),

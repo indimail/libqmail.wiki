@@ -4,7 +4,7 @@ iarray_init - initialize iarray data structure
 
 # SYNTAX
 
-**#include \<iarray.h>**
+**\#include \<iarray.h\>**
 
 void **iarray_init**(array\* *x*, size_t *elemsize*);
 
@@ -17,6 +17,6 @@ iarray_init initializes an iarray so that it can hold elements of size
 not fail.
 
 # SEE ALSO
-[iarray_allocate(3)](https://github.com/mbhangui/libqmail/wiki/iarray_allocate.3),
-[iarray_get(3)](https://github.com/mbhangui/libqmail/wiki/iarray_get.3),
-[iarray_free(3)](https://github.com/mbhangui/libqmail/wiki/iarray_free.3),
+[iarray_allocate(3)](https://github.com/indimail/libqmail/wiki/iarray_allocate.3),
+[iarray_get(3)](https://github.com/indimail/libqmail/wiki/iarray_get.3),
+[iarray_free(3)](https://github.com/indimail/libqmail/wiki/iarray_free.3),

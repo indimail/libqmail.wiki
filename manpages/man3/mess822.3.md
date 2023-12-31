@@ -4,7 +4,7 @@ mess822 - parse a mail message header in RFC 822 format
 
 # SYNTAX
 
-**#include \<mess822.h>**
+**\#include \<mess822.h\>**
 
 int **mess822_begin**(&*h*,*a*);  
 int **mess822_line**(&*h*,&*line*);  
@@ -21,9 +21,9 @@ mess822_header *h* = MESS822_HEADER;
 To be filled in.
 
 # SEE ALSO
-[mess822_addr(3)](https://github.com/mbhangui/libqmail/wiki/mess822_addr.3),
-[mess822_date(3)](https://github.com/mbhangui/libqmail/wiki/mess822_date.3),
-[mess822_fold(3)](https://github.com/mbhangui/libqmail/wiki/mess822_fold.3),
-[mess822_quote(3)](https://github.com/mbhangui/libqmail/wiki/mess822_quote.3),
-[mess822_token(3)](https://github.com/mbhangui/libqmail/wiki/mess822_token.3),
-[mess822_when(3)](https://github.com/mbhangui/libqmail/wiki/mess822_when.3),
+[mess822_addr(3)](https://github.com/indimail/libqmail/wiki/mess822_addr.3),
+[mess822_date(3)](https://github.com/indimail/libqmail/wiki/mess822_date.3),
+[mess822_fold(3)](https://github.com/indimail/libqmail/wiki/mess822_fold.3),
+[mess822_quote(3)](https://github.com/indimail/libqmail/wiki/mess822_quote.3),
+[mess822_token(3)](https://github.com/indimail/libqmail/wiki/mess822_token.3),
+[mess822_when(3)](https://github.com/indimail/libqmail/wiki/mess822_when.3),

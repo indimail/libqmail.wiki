@@ -4,7 +4,7 @@ iarray_allocate - get pointer to nth element in iarray
 
 # SYNTAX
 
-**#include \<iarray.h>**
+**\#include \<iarray.h\>**
 
 void\* **iarray_allocate**(iarray\* *x*, size_t *pos*);
 
@@ -30,6 +30,6 @@ Return a pointer to the requested element. If there was a memory
 allocation failure, returns NULL.
 
 # SEE ALSO
-[iarray_init(3)](https://github.com/mbhangui/libqmail/wiki/iarray_init.3),
-[iarray_get(3)](https://github.com/mbhangui/libqmail/wiki/iarray_get.3),
-[iarray_free(3)](https://github.com/mbhangui/libqmail/wiki/iarray_free.3),
+[iarray_init(3)](https://github.com/indimail/libqmail/wiki/iarray_init.3),
+[iarray_get(3)](https://github.com/indimail/libqmail/wiki/iarray_get.3),
+[iarray_free(3)](https://github.com/indimail/libqmail/wiki/iarray_free.3),

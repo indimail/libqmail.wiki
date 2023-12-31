@@ -4,7 +4,7 @@ now - get current time, in seconds
 
 # SYNTAX
 
-**#include \<now.h>**
+**\#include \<now.h\>**
 
 datetime_sec **now**();
 
@@ -14,5 +14,5 @@ datetime_sec **now**();
 the end of 1969 TAI.
 
 # SEE ALSO
-[datetime(3)](https://github.com/mbhangui/libqmail/wiki/datetime.3),
+[datetime(3)](https://github.com/indimail/libqmail/wiki/datetime.3),
 time(3)

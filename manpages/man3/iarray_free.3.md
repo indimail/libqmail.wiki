@@ -4,7 +4,7 @@ iarray_free - free iarray data structure
 
 # SYNTAX
 
-**#include \<iarray.h>**
+**\#include \<iarray.h\>**
 
 void **iarray_free**(iarray\* *x*);
 
@@ -16,6 +16,6 @@ Using the array during or after iarray_free results in undefined
 behavior.
 
 # SEE ALSO
-[iarray_allocate(3)](https://github.com/mbhangui/libqmail/wiki/iarray_allocate.3),
-[iarray_get(3)](https://github.com/mbhangui/libqmail/wiki/iarray_get.3),
-[iarray_allocate(3)](https://github.com/mbhangui/libqmail/wiki/iarray_allocate.3),
+[iarray_allocate(3)](https://github.com/indimail/libqmail/wiki/iarray_allocate.3),
+[iarray_get(3)](https://github.com/indimail/libqmail/wiki/iarray_get.3),
+[iarray_allocate(3)](https://github.com/indimail/libqmail/wiki/iarray_allocate.3),

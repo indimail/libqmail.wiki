@@ -4,7 +4,7 @@ scan_long - parse an long integer in decimal ASCII representation
 
 # SYNTAX
 
-**#include \<scan.h>**
+**\#include \<scan.h\>**
 
 unsigned int **scan_long**(const char \**src*,long \**dest*);
 
@@ -15,7 +15,7 @@ scan_long parses a long integer in decimal ASCII representation from
 read from *src*.
 
 # SEE ALSO
-[scan_ulong(3)](https://github.com/mbhangui/libqmail/wiki/scan_ulong.3),
-[scan_xlong(3)](https://github.com/mbhangui/libqmail/wiki/scan_xlong.3),
-[scan_8long(3)](https://github.com/mbhangui/libqmail/wiki/scan_8long.3),
-[fmt_long(3)](https://github.com/mbhangui/libqmail/wiki/fmt_long.3),
+[scan_ulong(3)](https://github.com/indimail/libqmail/wiki/scan_ulong.3),
+[scan_xlong(3)](https://github.com/indimail/libqmail/wiki/scan_xlong.3),
+[scan_8long(3)](https://github.com/indimail/libqmail/wiki/scan_8long.3),
+[fmt_long(3)](https://github.com/indimail/libqmail/wiki/fmt_long.3),

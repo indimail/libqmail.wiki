@@ -4,7 +4,7 @@ uint64_pack - write an unsigned little-endian 64-bit integer
 
 # SYNTAX
 
-**#include \<uint64.h>**
+**\#include \<uint64.h\>**
 
 uint64 *u*;
 
@@ -18,5 +18,5 @@ uint64_pack portably writes a uint64 *u* to *s* in little-endian byte
 order.
 
 # SEE ALSO
-[uint64_unpack(3)](https://github.com/mbhangui/libqmail/wiki/uint64_unpack.3),
-[uint64_pack_big(3)](https://github.com/mbhangui/libqmail/wiki/uint64_pack_big.3),
+[uint64_unpack(3)](https://github.com/indimail/libqmail/wiki/uint64_unpack.3),
+[uint64_pack_big(3)](https://github.com/indimail/libqmail/wiki/uint64_pack_big.3),

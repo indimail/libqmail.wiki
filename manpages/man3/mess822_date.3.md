@@ -4,7 +4,7 @@ mess822_date - print a timestamp in RFC 822 format
 
 # SYNTAX
 
-**#include \<mess822.h>**
+**\#include \<mess822.h\>**
 
 int **mess822_date**(&*sa*,&*t*);
 
@@ -16,8 +16,8 @@ mess822_time *t*;
 **mess822_date** takes the timestamp in *t* and puts it into *sa* in RFC
 822 format. It returns 1 on success, 0 if it runs out of memory.
 
-See **http://pobox.com/\~djb/proto/immhf/date.html** for a description
-of the RFC 822 timestamp format. Typical example:
+See **http://pobox.com/~djb/proto/immhf/date.html** for a description of
+the RFC 822 timestamp format. Typical example:
 
        16 Aug 1998 15:09:01 -0000
 
@@ -35,6 +35,6 @@ that its output will make sense.
 **mess822_date** can handle years from 1900 through at least 2000000000.
 
 # SEE ALSO
-[caltime(3)](https://github.com/mbhangui/libqmail/wiki/caltime.3),
-[mess822(3)](https://github.com/mbhangui/libqmail/wiki/mess822.3),
-[mess822_when(3)](https://github.com/mbhangui/libqmail/wiki/mess822_when.3),
+[caltime(3)](https://github.com/indimail/libqmail/wiki/caltime.3),
+[mess822(3)](https://github.com/indimail/libqmail/wiki/mess822.3),
+[mess822_when(3)](https://github.com/indimail/libqmail/wiki/mess822_when.3),

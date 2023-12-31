@@ -4,7 +4,7 @@ caltime - calendar dates and times
 
 # SYNTAX
 
-**#include \<caltime.h>**
+**\#include \<caltime.h\>**
 
 unsigned int **caltime_fmt**(*s*,&*ct*);  
 unsigned int **caltime_scan**(*s*,&*ct*);
@@ -38,6 +38,6 @@ It returns the number of characters read. If *s* does not start with an
 ISO-style date and time (including offset), **caltime_scan** returns 0.
 
 # SEE ALSO
-[caltime_tai(3)](https://github.com/mbhangui/libqmail/wiki/caltime_tai.3),
-[caldate(3)](https://github.com/mbhangui/libqmail/wiki/caldate.3),
-[tai(3)](https://github.com/mbhangui/libqmail/wiki/tai.3),
+[caltime_tai(3)](https://github.com/indimail/libqmail/wiki/caltime_tai.3),
+[caldate(3)](https://github.com/indimail/libqmail/wiki/caldate.3),
+[tai(3)](https://github.com/indimail/libqmail/wiki/tai.3),

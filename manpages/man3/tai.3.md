@@ -4,7 +4,7 @@ tai - manipulate times with 1-second precision
 
 # SYNTAX
 
-**#include \<tai.h>**
+**\#include \<tai.h\>**
 
 double **tai_approx**(&*t*);
 
@@ -25,7 +25,7 @@ operations; applications should not look inside **struct tai.**
 A **struct tai** variable is commonly used to store a TAI64 label. Each
 TAI64 label refers to one second of real time. TAI64 labels span a
 period of hundreds of billions of years. See
-**http://pobox.com/\~djb/proto/tai64.txt** for more information.
+**http://pobox.com/~djb/proto/tai64.txt** for more information.
 
 A **struct tai** variable may also be used to store the numerical
 difference between two TAI64 labels.
@@ -44,7 +44,7 @@ The inputs and outputs may overlap.
 *t*. The inputs and outputs may overlap.
 
 # SEE ALSO
-[tai_now(3)](https://github.com/mbhangui/libqmail/wiki/tai_now.3),
-[tai_pack(3)](https://github.com/mbhangui/libqmail/wiki/tai_pack.3),
-[taia(3)](https://github.com/mbhangui/libqmail/wiki/taia.3),
+[tai_now(3)](https://github.com/indimail/libqmail/wiki/tai_now.3),
+[tai_pack(3)](https://github.com/indimail/libqmail/wiki/tai_pack.3),
+[taia(3)](https://github.com/indimail/libqmail/wiki/taia.3),
 utc(3)

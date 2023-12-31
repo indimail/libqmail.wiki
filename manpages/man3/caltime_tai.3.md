@@ -4,8 +4,8 @@ caltime_tai - convert calendar dates and times
 
 # SYNTAX
 
-**#include \<caltime.h>**  
-**#include \<tai.h>**
+**\#include \<caltime.h\>**  
+**\#include \<tai.h\>**
 
 void **caltime_tai**(&*ct*,&*t*);  
 void **caltime_utc**(&*ct*,&*t*,&*weekday*,&*yearday*);
@@ -37,7 +37,7 @@ thousand years, as discussed in **caldate_mjd**(3). This means that
 future.
 
 # SEE ALSO
-[caldate_mjd(3)](https://github.com/mbhangui/libqmail/wiki/caldate_mjd.3),
-[caltime(3)](https://github.com/mbhangui/libqmail/wiki/caltime.3),
-[tai(3)](https://github.com/mbhangui/libqmail/wiki/tai.3),
-[leapsecs(3)](https://github.com/mbhangui/libqmail/wiki/leapsecs.3),
+[caldate_mjd(3)](https://github.com/indimail/libqmail/wiki/caldate_mjd.3),
+[caltime(3)](https://github.com/indimail/libqmail/wiki/caltime.3),
+[tai(3)](https://github.com/indimail/libqmail/wiki/tai.3),
+[leapsecs(3)](https://github.com/indimail/libqmail/wiki/leapsecs.3),

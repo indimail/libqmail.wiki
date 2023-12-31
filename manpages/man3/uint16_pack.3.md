@@ -4,7 +4,7 @@ uint16_pack - write an unsigned little-endian 16-bit integer
 
 # SYNTAX
 
-**#include \<uint16.h>**
+**\#include \<uint16.h\>**
 
 uint16 *u*;
 
@@ -19,5 +19,5 @@ uint16_pack portably writes a uint16 *u* to *s* in little-endian byte
 order.
 
 # SEE ALSO
-[uint16_unpack(3)](https://github.com/mbhangui/libqmail/wiki/uint16_unpack.3),
-[uint16_pack_big(3)](https://github.com/mbhangui/libqmail/wiki/uint16_pack_big.3),
+[uint16_unpack(3)](https://github.com/indimail/libqmail/wiki/uint16_unpack.3),
+[uint16_pack_big(3)](https://github.com/indimail/libqmail/wiki/uint16_pack_big.3),

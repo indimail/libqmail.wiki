@@ -62,5 +62,5 @@ is set to NULL.
 *buflen*).
 
 # SEE ALSO
-[qgetservent(3)](https://github.com/mbhangui/libqmail/wiki/qgetservent.3),
+[qgetservent(3)](https://github.com/indimail/libqmail/wiki/qgetservent.3),
 services(5)

@@ -4,7 +4,7 @@ uint32_unpack_big - read an unsigned big-endian 32-bit integer
 
 # SYNTAX
 
-**#include \<uint32.h>**
+**\#include \<uint32.h\>**
 
 uint32 *u*;
 
@@ -20,5 +20,5 @@ architecture (i.e. in network byte order) from *s* and writes it into
 *u* in the native byte order.
 
 # SEE ALSO
-[uint32_pack_big(3)](https://github.com/mbhangui/libqmail/wiki/uint32_pack_big.3),
-[uint32_unpack(3)](https://github.com/mbhangui/libqmail/wiki/uint32_unpack.3),
+[uint32_pack_big(3)](https://github.com/indimail/libqmail/wiki/uint32_pack_big.3),
+[uint32_unpack(3)](https://github.com/indimail/libqmail/wiki/uint32_unpack.3),

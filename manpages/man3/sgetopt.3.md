@@ -4,7 +4,7 @@ sgetopt - get option character from command line
 
 # SYNTAX
 
-**#include \<sgetopt.h>**
+**\#include \<sgetopt.h\>**
 
 # DESCRIPTION
 
@@ -23,6 +23,6 @@ Placed into the public domain by Daniel J. Bernstein.
 
 # SEE ALSO
 getopt(3)
-[subgetopt(3)](https://github.com/mbhangui/libqmail/wiki/subgetopt.3),
+[subgetopt(3)](https://github.com/indimail/libqmail/wiki/subgetopt.3),
 subfd(3)
-[substdio(3)](https://github.com/mbhangui/libqmail/wiki/substdio.3),
+[substdio(3)](https://github.com/indimail/libqmail/wiki/substdio.3),

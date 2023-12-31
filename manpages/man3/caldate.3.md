@@ -4,7 +4,7 @@ caldate - calendar dates
 
 # SYNTAX
 
-**#include \<caldate.h>**
+**\#include \<caldate.h\>**
 
 unsigned int **caldate_fmt**(*s*,&*cd*);  
 unsigned int **caldate_scan**(*s*,&*cd*);
@@ -28,5 +28,5 @@ of characters read. If *s* does not start with an ISO-style date,
 **caldate_scan** returns 0.
 
 # SEE ALSO
-[caldate_mjd(3)](https://github.com/mbhangui/libqmail/wiki/caldate_mjd.3),
-[caltime(3)](https://github.com/mbhangui/libqmail/wiki/caltime.3),
+[caldate_mjd(3)](https://github.com/indimail/libqmail/wiki/caldate_mjd.3),
+[caltime(3)](https://github.com/indimail/libqmail/wiki/caltime.3),

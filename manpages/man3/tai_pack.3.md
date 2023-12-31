@@ -4,7 +4,7 @@ tai_pack - convert TAI64 labels to external format
 
 # SYNTAX
 
-**#include \<tai.h>**
+**\#include \<tai.h\>**
 
 void **tai_pack**(*buf*,&*t*);  
 void **tai_unpack**(*buf*,&*t*);
@@ -22,8 +22,8 @@ internal format in *t*.
 
 **TAI_PACK** is 8.
 
-See **http://pobox.com/\~djb/proto/tai64.txt** for more information
-about TAI64 format.
+See **http://pobox.com/~djb/proto/tai64.txt** for more information about
+TAI64 format.
 
 # SEE ALSO
-[tai(3)](https://github.com/mbhangui/libqmail/wiki/tai.3)
+[tai(3)](https://github.com/indimail/libqmail/wiki/tai.3)

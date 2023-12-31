@@ -4,7 +4,7 @@ array_allocate - make sure array has at least n elements allocated
 
 # SYNTAX
 
-**#include \<array.h>**
+**\#include \<array.h\>**
 
 void\* **array_allocate**(array\* *x*, uint64 *membersize*, int64
 *pos*);
@@ -37,11 +37,11 @@ If something goes wrong, array_allocate returns 0, setting **errno**
 appropriately, without touching *x*. In particular, array_allocate
 returns 0 if
 
--   *x* has failed, or
+- *x* has failed, or
 
--   *pos* is negative, or
+- *pos* is negative, or
 
--   not enough memory is available.
+- not enough memory is available.
 
 array_allocate does *not* change *x* to have failed; if you want to do
 that, use array_fail.
@@ -56,6 +56,6 @@ array is enlarged to a very large array, this can lead to swapping and
 blocking.
 
 # SEE ALSO
-[array_get(3)](https://github.com/mbhangui/libqmail/wiki/array_get.3),
-[array_start(3)](https://github.com/mbhangui/libqmail/wiki/array_start.3),
-[array_fail(3)](https://github.com/mbhangui/libqmail/wiki/array_fail.3),
+[array_get(3)](https://github.com/indimail/libqmail/wiki/array_get.3),
+[array_start(3)](https://github.com/indimail/libqmail/wiki/array_start.3),
+[array_fail(3)](https://github.com/indimail/libqmail/wiki/array_fail.3),

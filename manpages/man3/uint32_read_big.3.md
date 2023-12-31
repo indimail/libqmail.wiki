@@ -4,7 +4,7 @@ uint32_read_big - read an unsigned big-endian 32-bit integer
 
 # SYNTAX
 
-**#include \<uint32.h>**
+**\#include \<uint32.h\>**
 
 uint32 **uint32_read_big**(const char *s*\[4\]);
 
@@ -17,5 +17,5 @@ uint32_read_big portably reads a uint32 as stored on a big-endian
 architecture from *s* and returns it.
 
 # SEE ALSO
-[uint32_unpack(3)](https://github.com/mbhangui/libqmail/wiki/uint32_unpack.3),
-[uint32_unpack_big(3)](https://github.com/mbhangui/libqmail/wiki/uint32_unpack_big.3),
+[uint32_unpack(3)](https://github.com/indimail/libqmail/wiki/uint32_unpack.3),
+[uint32_unpack_big(3)](https://github.com/indimail/libqmail/wiki/uint32_unpack_big.3),

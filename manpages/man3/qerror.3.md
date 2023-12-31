@@ -4,7 +4,7 @@ error - syscall error codes
 
 # SYNTAX
 
-**#include \<error.h>**
+**\#include \<error.h\>**
 
 extern int **errno**;
 
@@ -29,5 +29,5 @@ The **error** library provides portable names for a variety of possible
 **errno** values.
 
 # SEE ALSO
-[error_str(3)](https://github.com/mbhangui/libqmail/wiki/error_str.3),
-[error_temp(3)](https://github.com/mbhangui/libqmail/wiki/error_temp.3),
+[error_str(3)](https://github.com/indimail/libqmail/wiki/error_str.3),
+[error_temp(3)](https://github.com/indimail/libqmail/wiki/error_temp.3),

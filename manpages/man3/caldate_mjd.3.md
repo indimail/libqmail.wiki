@@ -4,7 +4,7 @@ caldate_mjd - manipulate calendar dates
 
 # SYNTAX
 
-**#include \<caldate.h>**
+**\#include \<caldate.h\>**
 
 void **caldate_frommjd**(&*cd*,*day*,*weekday*,*yearday*);  
 long **caldate_mjd**(&*cd*);  
@@ -68,4 +68,4 @@ Day numbers will overflow a 32-bit **long** sometime after the year
 **caldate_mjd** does not check for overflow.
 
 # SEE ALSO
-[caldate(3)](https://github.com/mbhangui/libqmail/wiki/caldate.3)
+[caldate(3)](https://github.com/indimail/libqmail/wiki/caldate.3)

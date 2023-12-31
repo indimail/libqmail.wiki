@@ -4,7 +4,7 @@ substdio - the Sub-Standard Input/Output Library
 
 # SYNTAX
 
-**#include \<substdio.h>**
+**\#include \<substdio.h\>**
 
 void **substdio_fdbuf**(&*s*,*op*,*fd*,*buf*,*len*);
 
@@ -55,7 +55,7 @@ initialize a **substdio** variable:
 **substdio** variable.
 
 # SEE ALSO
-[substdio_in(3)](https://github.com/mbhangui/libqmail/wiki/substdio_in.3),
-[substdio_out(3)](https://github.com/mbhangui/libqmail/wiki/substdio_out.3),
-[substdio_copy(3)](https://github.com/mbhangui/libqmail/wiki/substdio_copy.3),
+[substdio_in(3)](https://github.com/indimail/libqmail/wiki/substdio_in.3),
+[substdio_out(3)](https://github.com/indimail/libqmail/wiki/substdio_out.3),
+[substdio_copy(3)](https://github.com/indimail/libqmail/wiki/substdio_copy.3),
 error(3)

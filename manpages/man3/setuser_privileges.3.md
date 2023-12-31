@@ -4,7 +4,7 @@ setuser_privileges - set user identity
 
 # SYNTAX
 
-**#include \<setuserid.h>**
+**\#include \<setuserid.h\>**
 
 int **setuser_privileges**(uid_t *uid*, gid_t *gid*, char\* *user*);
 
@@ -21,20 +21,20 @@ setuser_privileges returns -1 on failure, 0 on success
 setuid(2)
 setgid(2)
 setgroups(2)
-[qgetpwnam(3)](https://github.com/mbhangui/libqmail/wiki/qgetpwnam.3),
-[qgetpwuid(3)](https://github.com/mbhangui/libqmail/wiki/qgetpwuid.3),
+[qgetpwnam(3)](https://github.com/indimail/libqmail/wiki/qgetpwnam.3),
+[qgetpwuid(3)](https://github.com/indimail/libqmail/wiki/qgetpwuid.3),
 qgetpwnam_r(3)
-[qgetpwuid_r(3)](https://github.com/mbhangui/libqmail/wiki/qgetpwuid_r.3),
-[qgetgrnam(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrnam.3),
-[qgetgrgid(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrgid.3),
-[qgetgrnam_r(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrnam_r.3),
-[qgetgrgid_r(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrgid_r.3),
-[qgetpwent(3)](https://github.com/mbhangui/libqmail/wiki/qgetpwent.3),
-[qsetpwent(3)](https://github.com/mbhangui/libqmail/wiki/qsetpwent.3),
-[qendpwent(3)](https://github.com/mbhangui/libqmail/wiki/qendpwent.3),
-[qgetgrent(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrent.3),
-[qsetgrent(3)](https://github.com/mbhangui/libqmail/wiki/qsetgrent.3),
-[qendgrent(3)](https://github.com/mbhangui/libqmail/wiki/qendgrent.3),
-[grpscan(3)](https://github.com/mbhangui/libqmail/wiki/grpscan.3),
-[grpscan(3)](https://github.com/mbhangui/libqmail/wiki/grpscan.3),
-[setuserid(3)](https://github.com/mbhangui/libqmail/wiki/setuserid.3),
+[qgetpwuid_r(3)](https://github.com/indimail/libqmail/wiki/qgetpwuid_r.3),
+[qgetgrnam(3)](https://github.com/indimail/libqmail/wiki/qgetgrnam.3),
+[qgetgrgid(3)](https://github.com/indimail/libqmail/wiki/qgetgrgid.3),
+[qgetgrnam_r(3)](https://github.com/indimail/libqmail/wiki/qgetgrnam_r.3),
+[qgetgrgid_r(3)](https://github.com/indimail/libqmail/wiki/qgetgrgid_r.3),
+[qgetpwent(3)](https://github.com/indimail/libqmail/wiki/qgetpwent.3),
+[qsetpwent(3)](https://github.com/indimail/libqmail/wiki/qsetpwent.3),
+[qendpwent(3)](https://github.com/indimail/libqmail/wiki/qendpwent.3),
+[qgetgrent(3)](https://github.com/indimail/libqmail/wiki/qgetgrent.3),
+[qsetgrent(3)](https://github.com/indimail/libqmail/wiki/qsetgrent.3),
+[qendgrent(3)](https://github.com/indimail/libqmail/wiki/qendgrent.3),
+[grpscan(3)](https://github.com/indimail/libqmail/wiki/grpscan.3),
+[grpscan(3)](https://github.com/indimail/libqmail/wiki/grpscan.3),
+[setuserid(3)](https://github.com/indimail/libqmail/wiki/setuserid.3),

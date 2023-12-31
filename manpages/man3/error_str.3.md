@@ -4,7 +4,7 @@ error_str - names for syscall error codes
 
 # SYNTAX
 
-**#include \<error.h>**
+**\#include \<error.h\>**
 
 char \***error_str**(*e*);
 
@@ -16,4 +16,4 @@ int *e*;
 *e*. Normally *e* is **errno**.
 
 # SEE ALSO
-[qerror(3)](https://github.com/mbhangui/libqmail/wiki/qerror.3)
+[qerror(3)](https://github.com/indimail/libqmail/wiki/qerror.3)

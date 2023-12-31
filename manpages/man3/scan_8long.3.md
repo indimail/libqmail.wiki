@@ -5,7 +5,7 @@ representation
 
 # SYNTAX
 
-**#include \<scan.h>**
+**\#include \<scan.h\>**
 
 size_t **scan_8long**(const char \**src*,unsigned long \**dest*);
 
@@ -16,4 +16,4 @@ from *src* and writes the result into *dest*. It returns the number of
 bytes read from *src*.
 
 # SEE ALSO
-[scan_xlong(3)](https://github.com/mbhangui/libqmail/wiki/scan_xlong.3)
+[scan_xlong(3)](https://github.com/indimail/libqmail/wiki/scan_xlong.3)

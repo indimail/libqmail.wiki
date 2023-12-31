@@ -4,7 +4,7 @@ iarray_get - get pointer to nth element in iarray
 
 # SYNTAX
 
-**#include \<iarray.h>**
+**\#include \<iarray.h\>**
 
 void\* **iarray_get**(iarray\* *x*, size_t *pos*);
 
@@ -24,6 +24,6 @@ Return a pointer to the requested element. If there is no such element
 in the array, returns NULL.
 
 # SEE ALSO
-[iarray_init(3)](https://github.com/mbhangui/libqmail/wiki/iarray_init.3),
-[iarray_allocate(3)](https://github.com/mbhangui/libqmail/wiki/iarray_allocate.3),
-[iarray_free(3)](https://github.com/mbhangui/libqmail/wiki/iarray_free.3),
+[iarray_init(3)](https://github.com/indimail/libqmail/wiki/iarray_init.3),
+[iarray_allocate(3)](https://github.com/indimail/libqmail/wiki/iarray_allocate.3),
+[iarray_free(3)](https://github.com/indimail/libqmail/wiki/iarray_free.3),

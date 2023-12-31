@@ -26,7 +26,7 @@ database, to allow repeated scans.
 The **qendgrent**() function is used to close the group database after
 all processing has been performed.
 
-The *group* structure is defined in *\<grp.h>* as follows:
+The *group* structure is defined in *\<grp.h\>* as follows:
 
     struct group {
         char   *gr_name;        /* group name */
@@ -74,8 +74,8 @@ Temporary error happened.
 local group database file
 
 # SEE ALSO
-[qgetgrent_r(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrent_r.3),
-[qgetgrgid(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrgid.3),
-[qgetgrnam(3)](https://github.com/mbhangui/libqmail/wiki/qgetgrnam.3),
-[grpscan(3)](https://github.com/mbhangui/libqmail/wiki/grpscan.3),
+[qgetgrent_r(3)](https://github.com/indimail/libqmail/wiki/qgetgrent_r.3),
+[qgetgrgid(3)](https://github.com/indimail/libqmail/wiki/qgetgrgid.3),
+[qgetgrnam(3)](https://github.com/indimail/libqmail/wiki/qgetgrnam.3),
+[grpscan(3)](https://github.com/indimail/libqmail/wiki/grpscan.3),
 group(5)

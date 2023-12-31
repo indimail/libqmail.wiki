@@ -5,7 +5,7 @@ file descriptors
 
 # SYNTAX
 
-**#include "ioause.h"**
+**\#include "ioause.h"**
 
 int **iopause**(iopause_fd \**x*,unsigned int *len*,struct taia
 \**deadline*,struct taia \**stamp*);
@@ -72,4 +72,4 @@ Parts of the description are taken from the 'libowfat' man page.
 # SEE ALSO
 select(2)
 poll(3)
-[taia(3)](https://github.com/mbhangui/libqmail/wiki/taia.3),
+[taia(3)](https://github.com/indimail/libqmail/wiki/taia.3),

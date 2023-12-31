@@ -4,7 +4,7 @@ array_cat - append one array to another
 
 # SYNTAX
 
-**#include \<array.h>**
+**\#include \<array.h\>**
 
 void **array_cat**(array\* *x*,array\* *y*);
 
@@ -25,11 +25,11 @@ If not enough memory is available, array_cat switches *x* to have
 failed.
 
 # SEE ALSO
-[array_allocate(3)](https://github.com/mbhangui/libqmail/wiki/array_allocate.3),
-[array_get(3)](https://github.com/mbhangui/libqmail/wiki/array_get.3),
-[array_fail(3)](https://github.com/mbhangui/libqmail/wiki/array_fail.3),
-[array_reset(3)](https://github.com/mbhangui/libqmail/wiki/array_reset.3),
-[array_catb(3)](https://github.com/mbhangui/libqmail/wiki/array_catb.3),
-[array_cats(3)](https://github.com/mbhangui/libqmail/wiki/array_cats.3),
-[array_cats0(3)](https://github.com/mbhangui/libqmail/wiki/array_cats0.3),
-[array_cate(3)](https://github.com/mbhangui/libqmail/wiki/array_cate.3),
+[array_allocate(3)](https://github.com/indimail/libqmail/wiki/array_allocate.3),
+[array_get(3)](https://github.com/indimail/libqmail/wiki/array_get.3),
+[array_fail(3)](https://github.com/indimail/libqmail/wiki/array_fail.3),
+[array_reset(3)](https://github.com/indimail/libqmail/wiki/array_reset.3),
+[array_catb(3)](https://github.com/indimail/libqmail/wiki/array_catb.3),
+[array_cats(3)](https://github.com/indimail/libqmail/wiki/array_cats.3),
+[array_cats0(3)](https://github.com/indimail/libqmail/wiki/array_cats0.3),
+[array_cate(3)](https://github.com/indimail/libqmail/wiki/array_cate.3),

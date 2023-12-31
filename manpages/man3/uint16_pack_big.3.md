@@ -4,7 +4,7 @@ uint16_pack_big - write an unsigned big-endian 16-bit integer
 
 # SYNTAX
 
-**#include \<uint16.h>**
+**\#include \<uint16.h\>**
 
 uint16 *u*;
 
@@ -19,5 +19,5 @@ uint16_pack_big portably writes a uint16 *u* to *s* in big-endian (i.e.
 network) byte order.
 
 # SEE ALSO
-[uint16_unpack_big(3)](https://github.com/mbhangui/libqmail/wiki/uint16_unpack_big.3),
-[uint16_pack(3)](https://github.com/mbhangui/libqmail/wiki/uint16_pack.3),
+[uint16_unpack_big(3)](https://github.com/indimail/libqmail/wiki/uint16_unpack_big.3),
+[uint16_pack(3)](https://github.com/indimail/libqmail/wiki/uint16_pack.3),

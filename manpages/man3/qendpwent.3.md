@@ -27,7 +27,7 @@ database.
 The **qendpwent**() function is used to close the password database
 after all processing has been performed.
 
-The *passwd* structure is defined in *\<pwd.h>* as follows:
+The *passwd* structure is defined in *\<pwd.h\>* as follows:
 
     struct passwd {
         char   *pw_name;       /* username */
@@ -73,7 +73,7 @@ Temporary error happened.
 local password database file
 
 # SEE ALSO
-[qgetpwent_r(3)](https://github.com/mbhangui/libqmail/wiki/qgetpwent_r.3),
-[qgetpwnam(3)](https://github.com/mbhangui/libqmail/wiki/qgetpwnam.3),
-[qgetpwuid(3)](https://github.com/mbhangui/libqmail/wiki/qgetpwuid.3),
+[qgetpwent_r(3)](https://github.com/indimail/libqmail/wiki/qgetpwent_r.3),
+[qgetpwnam(3)](https://github.com/indimail/libqmail/wiki/qgetpwnam.3),
+[qgetpwuid(3)](https://github.com/indimail/libqmail/wiki/qgetpwuid.3),
 passwd(5)

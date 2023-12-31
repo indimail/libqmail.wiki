@@ -4,7 +4,7 @@ grpscan - return array of groups to which the user belongs
 
 # SYNTAX
 
-**#include \<setuserid.h>**
+**\#include \<setuserid.h\>**
 
 gid_t \***grpscan**(char \**user*, int \**ngroups*);
 
@@ -19,5 +19,5 @@ grpscan returns NULL on failure or gid_t array on success.
 # SEE ALSO
 setgroups(2)
 getgrent(3)
-[setuserid(3)](https://github.com/mbhangui/libqmail/wiki/setuserid.3),
-[setuser_privileges(3)](https://github.com/mbhangui/libqmail/wiki/setuser_privileges.3),
+[setuserid(3)](https://github.com/indimail/libqmail/wiki/setuserid.3),
+[setuser_privileges(3)](https://github.com/indimail/libqmail/wiki/setuser_privileges.3),

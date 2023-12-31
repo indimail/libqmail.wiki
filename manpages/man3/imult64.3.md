@@ -4,7 +4,7 @@ imult64 - integer multiplication with overflow checking
 
 # SYNTAX
 
-**#include \<safemult.h>**
+**\#include \<safemult.h\>**
 
 int **imult64**(int64 a,int64 b,int64\* c);
 
@@ -15,6 +15,6 @@ imult64 does c=a\*b and returns 1.
 In case of an integer overflow, imult64 leaves *c* alone and returns 0.
 
 # SEE ALSO
-[imult16(3)](https://github.com/mbhangui/libqmail/wiki/imult16.3),
-[imult32(3)](https://github.com/mbhangui/libqmail/wiki/imult32.3),
-[umult64(3)](https://github.com/mbhangui/libqmail/wiki/umult64.3),
+[imult16(3)](https://github.com/indimail/libqmail/wiki/imult16.3),
+[imult32(3)](https://github.com/indimail/libqmail/wiki/imult32.3),
+[umult64(3)](https://github.com/indimail/libqmail/wiki/umult64.3),

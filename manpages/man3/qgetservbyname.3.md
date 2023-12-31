@@ -38,7 +38,7 @@ database.
 The **qendservent**() function is used to close the services database
 after all processing has been performed.
 
-The *servent* structure is defined in *\<netdb.h>* as follows:
+The *servent* structure is defined in *\<netdb.h\>* as follows:
 
     struct servent {
         char  *s_name;       /* official service name */
@@ -73,5 +73,5 @@ structure, or NULL if an error occurs or the end of the file is reached.
 services database file
 
 # SEE ALSO
-[qgetservent_r(3)](https://github.com/mbhangui/libqmail/wiki/qgetservent_r.3),
+[qgetservent_r(3)](https://github.com/indimail/libqmail/wiki/qgetservent_r.3),
 services(5)

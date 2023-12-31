@@ -4,7 +4,7 @@ taia_pack - convert TAI64NA labels to external format
 
 # SYNTAX
 
-**#include \<taia.h>**
+**\#include \<taia.h\>**
 
 void **taia_pack**(*buf*,&*t*);  
 void **taia_unpack**(*buf*,&*t*);
@@ -22,8 +22,8 @@ internal format in *t*.
 
 **TAIA_PACK** is 16.
 
-See **http://pobox.com/\~djb/proto/tai64.txt** for more information
-about TAI64NA format.
+See **http://pobox.com/~djb/proto/tai64.txt** for more information about
+TAI64NA format.
 
 # SEE ALSO
-[taia(3)](https://github.com/mbhangui/libqmail/wiki/taia.3)
+[taia(3)](https://github.com/indimail/libqmail/wiki/taia.3)

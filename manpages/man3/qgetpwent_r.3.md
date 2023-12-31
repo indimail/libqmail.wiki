@@ -15,7 +15,7 @@ The function **qgetpwent_r**() is the reentrant versions of
 **qgetpwent**(3). It reads the next passwd entry from the stream
 initialized by **setpwent**(3).
 
-The *passwd* structure is defined in *\<pwd.h>* as follows:
+The *passwd* structure is defined in *\<pwd.h\>* as follows:
 
     struct passwd {
         char    *pw_name;      /* username */
@@ -63,7 +63,7 @@ The function **qgetpwent_r**() is not really reentrant since it shares
 the reading position in the stream with all other threads.
 
 # SEE ALSO
-[qgetpwent(3)](https://github.com/mbhangui/libqmail/wiki/qgetpwent.3),
-[qgetpwnam(3)](https://github.com/mbhangui/libqmail/wiki/qgetpwnam.3),
-[qgetpwuid(3)](https://github.com/mbhangui/libqmail/wiki/qgetpwuid.3),
+[qgetpwent(3)](https://github.com/indimail/libqmail/wiki/qgetpwent.3),
+[qgetpwnam(3)](https://github.com/indimail/libqmail/wiki/qgetpwnam.3),
+[qgetpwuid(3)](https://github.com/indimail/libqmail/wiki/qgetpwuid.3),
 passwd(5)

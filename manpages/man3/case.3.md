@@ -4,7 +4,7 @@ case - convert ASCII uppercase bytes to lowercase
 
 # SYNTAX
 
-**#include \<case.h>**
+**\#include \<case.h\>**
 
 void **case_lowers**(*s*);  
 void **case_lowerb**(*s*,*len*);
@@ -55,6 +55,6 @@ All comparisons are performed on unsigned bytes.
 # SEE ALSO
 byte_diff(3)
 byte_equal(3)
-[str_diff(3)](https://github.com/mbhangui/libqmail/wiki/str_diff.3),
+[str_diff(3)](https://github.com/indimail/libqmail/wiki/str_diff.3),
 str_equal(3)
-[str_start(3)](https://github.com/mbhangui/libqmail/wiki/str_start.3),
+[str_start(3)](https://github.com/indimail/libqmail/wiki/str_start.3),

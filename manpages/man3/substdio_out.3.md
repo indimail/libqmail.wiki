@@ -4,7 +4,7 @@ substdio_out - substdio output routines
 
 # SYNTAX
 
-**#include \<substdio.h>**
+**\#include \<substdio.h\>**
 
 int **substdio_put**(&*s*,*from*,*len*);  
 int **substdio_puts**(&*s*,*from*);
@@ -55,4 +55,4 @@ from **s.x** to **s.x** + **s.p**; there is free buffer space from to
 **s.n**.
 
 # SEE ALSO
-[substdio(3)](https://github.com/mbhangui/libqmail/wiki/substdio.3)
+[substdio(3)](https://github.com/indimail/libqmail/wiki/substdio.3)

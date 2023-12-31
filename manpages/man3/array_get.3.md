@@ -4,7 +4,7 @@ array_get - get pointer to nth element in array
 
 # SYNTAX
 
-**#include \<array.h>**
+**\#include \<array.h\>**
 
 void\* **array_get**(array\* *x*, uint64 *membersize*, int64 *pos*);
 
@@ -18,6 +18,6 @@ extra bytes, and it does not initialize any extra bytes. It returns 0 if
 bytes are initialized.
 
 # SEE ALSO
-[array_allocate(3)](https://github.com/mbhangui/libqmail/wiki/array_allocate.3),
-[array_fail(3)](https://github.com/mbhangui/libqmail/wiki/array_fail.3),
-[array_start(3)](https://github.com/mbhangui/libqmail/wiki/array_start.3),
+[array_allocate(3)](https://github.com/indimail/libqmail/wiki/array_allocate.3),
+[array_fail(3)](https://github.com/indimail/libqmail/wiki/array_fail.3),
+[array_start(3)](https://github.com/indimail/libqmail/wiki/array_start.3),

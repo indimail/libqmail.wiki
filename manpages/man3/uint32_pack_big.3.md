@@ -4,7 +4,7 @@ uint32_pack_big - write an unsigned big-endian 32-bit integer
 
 # SYNTAX
 
-**#include \<uint32.h>**
+**\#include \<uint32.h\>**
 
 uint32 *u*;
 
@@ -19,5 +19,5 @@ uint32_pack_big portably writes a uint32 *u* to *s* in big-endian (i.e.
 network) byte order.
 
 # SEE ALSO
-[uint32_unpack_big(3)](https://github.com/mbhangui/libqmail/wiki/uint32_unpack_big.3),
-[uint32_pack(3)](https://github.com/mbhangui/libqmail/wiki/uint32_pack.3),
+[uint32_unpack_big(3)](https://github.com/indimail/libqmail/wiki/uint32_unpack_big.3),
+[uint32_pack(3)](https://github.com/indimail/libqmail/wiki/uint32_pack.3),
